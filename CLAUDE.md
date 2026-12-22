@@ -50,7 +50,6 @@ eghwebsite/
 ├── index.html              # Homepage
 ├── about.html               # About Us page
 ├── leadership.html          # Leadership team
-├── careers.html             # Career opportunities
 ├── contact.html             # Contact information
 ├── publishing.html          # Publishing division
 ├── radio.html               # Radio division
@@ -225,7 +224,6 @@ Home
 - **Printing** (`printing.html`) - 4 printing companies, services, capabilities
 - **About** (`about.html`) - Company history and mission
 - **Leadership** (`leadership.html`) - Executive team profiles
-- **Careers** (`careers.html`) - Employment opportunities
 - **Contact** (`contact.html`) - Multi-location contact information
 
 ### Geographic Markets Served
